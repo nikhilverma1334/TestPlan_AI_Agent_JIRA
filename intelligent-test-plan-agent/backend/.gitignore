@@ -1,0 +1,26 @@
+# Environment variables — NEVER commit this file
+.env
+*.env.local
+*.env.*.local
+
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# Database (contains encrypted credentials)
+data/
+
+# Uploaded files
+uploads/
+
+# Temporary working files
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
